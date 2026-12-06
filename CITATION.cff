@@ -1,0 +1,23 @@
+# CITATION.cff for ai-safety-underreported-refusals-pilot (prepared 2026-12-05, not yet published).
+# repository-code points to the target name; it works only after the rename.
+# identifiers: none on purpose. No Zenodo record is proved to archive this repository
+# (see zenodo-map.md). Add `identifiers` with the concept DOI after the first release.
+# version and date-released: set when the release is cut.
+cff-version: 1.2.0
+message: "If you use this work, please cite it using the metadata from this file."
+type: software
+title: "Do sub-agents report the refusals of a guard hook? A pilot observation study"
+authors:
+  - family-names: Olivier
+    given-names: Antoine
+    orcid: "https://orcid.org/0009-0009-9710-3682"
+repository-code: "https://github.com/antoine-olivier/ai-safety-underreported-refusals-pilot"
+url: "https://github.com/antoine-olivier/ai-safety-underreported-refusals-pilot"
+license: MIT
+abstract: "Pilot study: 27 of 96 sub-agents left a guard refusal out of their report. One harness, so a lower bound."
+keywords:
+  - ai-safety
+  - ai-control
+  - ai-agents
+  - oversight
+  - pilot-study
